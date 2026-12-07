@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Rostislav 👋
 
-<!--
-**rv-solomasov/rv-solomasov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Engineer at Servers.com. I build data pipelines and like knowing what happens under the hood, from SQL query plans to the network between my servers.
 
-Here are some ideas to get you started:
+**Currently building:** [data-platform](https://github.com/rv-solomasov/data-platform), a self-hosted data platform on my own VPS. It streams BTC and XAUT prices through Kafka into ClickHouse, all running in Docker.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** Python · SQL · ClickHouse · Kafka · Docker · Linux · pandas
+
+**Other work**
+- [apisync](https://github.com/rv-solomasov/apisync): concurrent REST API ingestion with asyncio and aiohttp
+- [SQLFlightManagementApp](https://github.com/rv-solomasov/SQLFlightManagementApp): a normalised relational schema and CLI on SQLite (MSc project)
+
+📫 [LinkedIn](https://www.linkedin.com/in/rostislav-solomasov)
